@@ -145,7 +145,7 @@ songs:
     speed: 140
     transpose: 7
 
-  # German children's Christmas song
+  # German children's Christmas song 
   Still_Still_Still:
     enabled: true
     duty_cycle: 75
