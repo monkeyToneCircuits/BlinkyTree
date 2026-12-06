@@ -234,9 +234,9 @@ See [FLASHING_GUIDE.md](FLASHING_GUIDE.md) for more details.
 
 **CC-BY-NC 4.0** - Non-commercial use only
 
-You may share and adapt this project with attribution to **monkeyToneCircuits**.  
+You may share and adapt this project with attribution to **MonkeyToneCircuits**.  
 See [LICENSE](LICENSE) for details.
 
 ---
 
-**Made with ❤️ by monkeyToneCircuits**
+**Made with ❤️ by MonkeyToneCircuits**

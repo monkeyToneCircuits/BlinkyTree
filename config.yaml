@@ -1,7 +1,7 @@
 # BlinkyTree Configuration
 # ATtiny85 Interactive Christmas Tree
 #
-# Copyright (c) 2025 monkeyToneCircuits
+# Copyright (c) 2025 MonkeyToneCircuits
 # Licensed under CC-BY-NC 4.0
 # https://creativecommons.org/licenses/by-nc/4.0/
 #
@@ -22,7 +22,7 @@
 project:
   name: "BlinkyTree"
   version: "1.0.0"
-  author: "Dschi"
+  author: "MonkeyToneCircuits"
 
 # ============================================================================
 # HARDWARE CONFIGURATION
@@ -31,21 +31,21 @@ project:
 
 hardware:
   # LED system
-  led_brightness_default: 30     # Base LED brightness (10-100)
-  candle_flicker_speed: 150      # Candle flicker rate in ms (50-500, lower=faster)
-  candle_flicker_intensity: 70   # Flicker intensity percentage (20-100)
+  led_brightness_default: 30     # Default 30 Base LED brightness (10-100)
+  candle_flicker_speed: 150      # Default 150 Candle flicker rate in ms (50-500, lower=faster)
+  candle_flicker_intensity: 70   # Default 70 Flicker intensity percentage (20-100)
   
   # Audio system  
-  audio_max_frequency: 4000      # Maximum audio frequency (Hz)
-  audio_min_frequency: 100       # Minimum audio frequency (Hz)
-  audio_default_volume: 128      # Default audio volume (0-255)
-  song_cooldown: 3000           # Time between songs in ms (1000-10000)
-  note_separation: 50           # Gap between notes in ms (0-200)
-  startup_melody: false         # Play song at startup (true/false)
+  audio_max_frequency: 4000      # Default 4000 Maximum audio frequency (Hz)
+  audio_min_frequency: 100       # Default 100 Minimum audio frequency (Hz)
+  audio_default_volume: 128      # Default 128 Default audio volume (0-255)
+  song_cooldown: 3000           # Default 3000 Time between songs in ms (1000-10000)
+  note_separation: 50           # Default 50 Gap between notes in ms (0-200)
+  startup_melody: false         # Default false Play song at startup (true/false)
   
   # Sensor settings
-  breath_sensitivity: 1          # Breath detection threshold (1-100, lower=more sensitive)
-  sensor_update_rate: 5         # Sensor check interval in ms (1-50, lower=more responsive)
+  breath_sensitivity: 1          # Default 1 Breath detection threshold (1-100, lower=more sensitive)
+  sensor_update_rate: 5         # Default 5 Sensor check interval in ms (1-50, lower=more responsive)
 
 # ============================================================================
 # SONG CONFIGURATION (OPTIONAL)
@@ -145,8 +145,15 @@ songs:
     speed: 140
     transpose: 7
 
+  # German children's Christmas song
+  Still_Still_Still:
+    enabled: true
+    duty_cycle: 75
+    speed: 140
+    transpose: 7
+
 # ============================================================================
-# FEATURE CONFIGURATION
+# FEATURE CONFIGURATIONonnection/power/reset/wiring), not a co
 # ============================================================================
 features:
   # Lighting effect (only one can be active)

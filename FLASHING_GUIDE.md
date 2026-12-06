@@ -141,7 +141,7 @@ avrdude -c avrisp2 -P usb -p attiny85 -U flash:w:firmware.hex:i
 
 ### Still not working?
 
-- Post an issue on the [GitHub repository](https://github.com/monkeyToneCircuits/BlinkyTree/issues)
+- Post an issue on the [GitHub repository](https://github.com/MonkeyToneCircuits/BlinkyTree/issues)
 - Include error messages and programmer type
 - Check hardware connections with multimeter
 
@@ -198,5 +198,5 @@ avrdude -c usbasp -p attiny85 -U lfuse:w:0xE2:m -U hfuse:w:0xDF:m -U efuse:w:0xF
 
 ---
 
-**Made with ❤️ by monkeyToneCircuits**  
+**Made with ❤️ by MonkeyToneCircuits**  
 Licensed under CC-BY-NC 4.0

@@ -5,7 +5,7 @@
  * BlinkyTree Configuration File
  * ATtiny85 Interactive Christmas Tree
  *
- * Copyright (c) 2025 monkeyToneCircuits
+ * Copyright (c) 2025 MonkeyToneCircuits
  * Licensed under CC-BY-NC 4.0
  * https://creativecommons.org/licenses/by-nc/4.0/
  *
@@ -23,7 +23,7 @@
 // ============================================================================
 #define PROJECT_NAME "BlinkyTree"
 #define PROJECT_VERSION "1.0.0" // First public release
-#define PROJECT_AUTHOR "Dschi"
+#define PROJECT_AUTHOR "MonkeyToneCircuits"
 
 // ============================================================================
 // FEATURE CONFIGURATION - MAIN CONTROL CENTER

@@ -1,7 +1,7 @@
 /*
  * audio.cpp - Audio system for BlinkyTree
  *
- * Copyright (c) 2025 monkeyToneCircuits
+ * Copyright (c) 2025 MonkeyToneCircuits
  * Licensed under CC-BY-NC 4.0
  * https://creativecommons.org/licenses/by-nc/4.0/
  *
